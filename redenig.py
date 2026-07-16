@@ -1,0 +1,1 @@
+myfails = open("c:\Users\SZ TECH\Desktop\fails\Ahmed.txt", "r")
